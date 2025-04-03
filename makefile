@@ -1,4 +1,4 @@
-bin/musicalLL: createPlayList.o addNewSong.o playPlayList.o playSongGivenId.o playSongGivenName.o countNotesInASong.o deleteASongGivenId.o deletePlayList.o mainA3.o
+musicalLL: createPlayList.o addNewSong.o playPlayList.o playSongGivenId.o playSongGivenName.o countNotesInASong.o deleteASongGivenId.o deletePlayList.o mainA3.o
 	gcc createPlayList.o addNewSong.o playPlayList.o playSongGivenId.o playSongGivenName.o countNotesInASong.o deleteASongGivenId.o deletePlayList.o mainA3.o -o musicalLL
 createPlayList.o: src/createPlayList.c include/givenA3.h
 	gcc -Wall -std=c99 -c src/createPlayList.c
